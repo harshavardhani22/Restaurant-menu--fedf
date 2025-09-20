@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Menu</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+    <header>
+        <h1>Our Delicious Menu</h1>
+    </header>
+
+    <main>
+        <div class="controls">
+            <div class="filters">
+                <label for="category-filter">Filter by Category:</label>
+                <select id="category-filter">
+                    <option value="all">All</option>
+                    <option value="starters">Starters</option>
+                    <option value="main-courses">Main Courses</option>
+                    <option value="desserts">Desserts</option>
+                    <option value="beverages">Beverages</option>
+                </select>
+            </div>
+            <div class="sorting">
+                <label for="sort-by">Sort by:</label>
+                <select id="sort-by">
+                    <option value="name-asc">Name (A-Z)</option>
+                    <option value="name-desc">Name (Z-A)</option>
+                    <option value="price-asc">Price (Low to High)</option>
+                    <option value="price-desc">Price (High to Low)</option>
+                </select>
+            </div>
+        </div>
+
+        <section class="menu-items">
+            <div class="menu-item" data-category="starters" data-price="12.50" data-name="Bruschetta">
+                <h3>pizaa</h3>
+                <p>Toasted bread.</p>
+                <span class="price">$20</span>
+            </div>
+
+            <div class="menu-item" data-category="main-courses" data-price="25.00" data-name="Pasta">
+                <h3>Pasta</h3>
+                <p>Classic Italian pasta with eggs.</p>
+                <span class="price">$25.00</span>
+            </div>
+
+            <div class="menu-item" data-category="desserts" data-price="8.75" data-name="Tiramisu">
+                <h3>Tiramisu</h3>
+                <p>Layered coffee-soaked.</p>
+                <span class="price">$8.75</span>
+            </div>
+
+            <div class="menu-item" data-category="beverages" data-price="4.00" data-name="Espresso">
+                <h3>Espresso</h3>
+                <p>Strong, concentrated coffee.</p>
+                <span class="price">$4.00</span>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Our Restaurant</p>
+    </footer>
+
+    <script src="script.js"></script> 
+</body>
+</html>
